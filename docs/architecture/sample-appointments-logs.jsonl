@@ -1,0 +1,4 @@
+{"timestamp":"2026-04-23T20:49:59.122Z","level":"info","service":"appointments-service","message":"service_started_on_port_3002"}
+{"timestamp":"2026-04-23T20:50:09.268Z","level":"info","service":"appointments-service","correlationId":"3e55d79e-060e-421d-bb5d-d337cc6bfd41","method":"GET","path":"/health","statusCode":200,"durationMs":6,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:50:09.405Z","level":"info","service":"appointments-service","correlationId":"test-1","method":"POST","path":"/appointments","statusCode":201,"durationMs":31,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:52:22.349Z","level":"info","service":"appointments-service","correlationId":"exemplo-abc-123","method":"POST","path":"/appointments","statusCode":201,"durationMs":7,"message":"request_processed"}

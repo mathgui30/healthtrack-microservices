@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-23T20:51:42.546Z","level":"info","service":"patients-service","correlationId":"e8157cd0-821f-4146-a101-64bc98ba92c7","method":"GET","path":"/patients","statusCode":200,"durationMs":0,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:51:42.547Z","level":"info","service":"patients-service","correlationId":"5100655c-b405-47f5-9c08-ed744164ebc6","method":"GET","path":"/patients","statusCode":200,"durationMs":1,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:51:42.547Z","level":"info","service":"patients-service","correlationId":"b6d1de59-fc65-477e-9b1f-0c676c5ecb9b","method":"GET","path":"/patients","statusCode":200,"durationMs":0,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:52:22.272Z","level":"info","service":"patients-service","correlationId":"exemplo-abc-123","method":"GET","path":"/patients","statusCode":200,"durationMs":1,"message":"request_processed"}
+{"timestamp":"2026-04-23T20:52:22.347Z","level":"info","service":"patients-service","correlationId":"exemplo-abc-123","method":"GET","path":"/patients/1","statusCode":200,"durationMs":1,"message":"request_processed"}
